@@ -1,0 +1,3 @@
+- Creating a biosphere-in-a-box that merges science, sustainability, and design  
+- Making ecosystems visible and experiential  
+- Relevance to both Earth’s climate future and space exploration  
