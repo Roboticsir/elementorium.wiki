@@ -1,32 +1,32 @@
 # 📘 Elementorium Wiki
 
 - **01 - Overview**
-  - [Vision & Relevance](01--Overview/Vision-&-Relevance.md)
-  - [Problem & Solution](01--Overview/Problem-&-Solution.md)
-  - [Future Impact](01--Overview/Future-Impact.md)
+  - [Vision & Relevance](Vision-&-Relevance)
+  - [Problem & Solution](Problem-&-Solution)
+  - [Future Impact](Future-Impact)
 
 - **02 - Research & Methodology**
-  - [Scientific Principles](02--Research-&-Methodology/Scientific-Principles.md)
-  - [Engineering Design](02--Research-&-Methodology/Engineering-Design.md)
-  - [AI & Tech](02--Research-&-Methodology/AI-&-Tech.md)
+  - [Scientific Principles](Scientific-Principles)
+  - [Engineering Design](Engineering-Design)
+  - [AI & Tech](AI-&-Tech)
 
 - **03 - Technical Specs**
-  - [System Diagram](03--Technical-Specs/System-Diagram.md)
-  - [Materials & Software](03--Technical-Specs/Materials-&-Software.md)
+  - [System Diagram](System-Diagram)
+  - [Materials & Software](Materials-&-Software)
 
 - **04 - Progress & Lessons**
-  - [Daily Logs](04--Progress-&-Lessons/Daily-Logs.md)
-  - [Weekly Summaries](04--Progress-&-Lessons/Weekly-Summaries.md)
-  - [Failures & Lessons](04--Progress-&-Lessons/Failures-&-Lessons.md)
+  - [Daily Logs](Daily-Logs)
+  - [Weekly Summaries](Weekly-Summaries)
+  - [Failures & Lessons](Failures-&-Lessons)
 
 - **05 - Visuals & Prototypes**
-  - [Visuals & Prototypes](05--Visuals-&-Prototypes/Visuals-&-Prototypes.md)
+  - [Visuals & Prototypes](Visuals-&-Prototypes)
 
 - **06 - Team & Collaboration**
-  - [Team & Collaboration](06--Team-&-Collaboration/Team-&-Collaboration.md)
+  - [Team & Collaboration](Team-&-Collaboration)
 
 - **07 - Roadmap & Future**
-  - [Roadmap & Future](07--Roadmap-&-Future.md)
+  - [Roadmap & Future](Roadmap-&-Future)
 
 - **08 - Submission Docs**
-  - [Submission Docs](08--Submission-Docs.md)
+  - [Submission Docs](Submission-Docs)
