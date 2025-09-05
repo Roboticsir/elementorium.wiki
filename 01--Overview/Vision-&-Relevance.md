@@ -1,7 +1,4 @@
 
-# 🌍 Elementorium — Vision & Relevance  
-
----
 
 ## ✨ The Big Question  
 
